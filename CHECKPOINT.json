@@ -1,7 +1,7 @@
 {
   "schema": "B_BOT_RESEARCH_CHECKPOINT_V1",
   "release_contract": "FINAL_GATES_THEN_EXISTING_RUNTIME_WORKER_V1",
-  "source_run_id": "52522423137",
+  "source_run_id": "52610711927",
   "source_commit": "5b283c9123de820b48bf0c294046d200a13e5de4",
   "engine_sha256": "3c665f886a02757e3b35444b437312385d88790c47c6346e90c64dfc0a5a86ed",
   "input_archives": {
@@ -42721,12 +42721,12 @@
       "sha256": "653b222613736b0188714d2260c776f4f1c788faf215d542f4af75c7f8685564"
     },
     "strategy_lab/results/v3/entry_risk_calibration.json": {
-      "bytes": 248762,
-      "sha256": "92c5d0d7d33df74338dfcbdd2105daefa4510ec943255d26053e04bfed3a3eac"
+      "bytes": 250337,
+      "sha256": "df45ac4dd8b7b8bae2b55d9137c48f785e26fde2d7a72c875e41e6bb5d63877d"
     },
     "strategy_lab/results/v3/execution_cost_liquidity_measurement.json": {
       "bytes": 753,
-      "sha256": "c8b7792a493656c22bd1c709f8dfd56d2ec46b705f763b907f57248f218de8ae"
+      "sha256": "106534c515be21333cc04c5259b9d7ecf8e53cd8984746e52b0102187374a0a3"
     },
     "strategy_lab/results/v3/full_validation_stage5.json": {
       "bytes": 69027,
@@ -45110,7 +45110,7 @@
     },
     "strategy_lab/results/v3/historical_314_pipeline_stage2.json": {
       "bytes": 6166681,
-      "sha256": "d95b1511b1ffe79d0e4859ef137678b619e5df98ce27d3624dcb8fa4455f9e2f"
+      "sha256": "ed08d67dab411e6082bf2562bd16b79722505a388cc283691cea17bd70a7f1f3"
     },
     "strategy_lab/results/v3/individual_reentry_final_risk_stage4.json": {
       "bytes": 8318698,
@@ -45121,8 +45121,8 @@
       "sha256": "d33067188906e56752f90df2e7d8f2eba71103c76d34ef2d76906e7985a4f570"
     },
     "strategy_lab/results/v3/policy_research.json": {
-      "bytes": 4121491,
-      "sha256": "8a46e4593604b88c6ccfad037ee2ed617f0a13fea4c285ec6633ca3e6c0afbb6"
+      "bytes": 4121510,
+      "sha256": "f4f534e15ba75c06ec9768dde3fc7b8d22de7afce8902e26a2a6f98429f6dd7a"
     },
     "strategy_lab/results/v3/redeveloped_strategies/v3_adaptive_channel_rfull_validation_1.py": {
       "bytes": 2954,
@@ -45405,8 +45405,8 @@
       "sha256": "51380a11ca7026c178bce5e3dffadb9b0cd20df2864f00d1dcfed9f892b3271f"
     },
     "strategy_lab/results/v3/roadmap_queue.json": {
-      "bytes": 638040,
-      "sha256": "a6085ba3da06ee58d64f5f549e1c40043b95e7cc74e3f57b3f821a8b1f520a64"
+      "bytes": 639512,
+      "sha256": "797f3fcf075e85f114bf52f7112e1e653c4c1c5a75b51e3d6e77903d9752b374"
     },
     "strategy_lab/results/v3/runtime_diagnostics.json": {
       "bytes": 9457,
@@ -45427,7 +45427,7 @@
   },
   "p0_stage_status": {
     "schema": "B_BOT_P0_CHECKPOINT_STAGE_SNAPSHOT_V1",
-    "pipeline_sha256": "d95b1511b1ffe79d0e4859ef137678b619e5df98ce27d3624dcb8fa4455f9e2f",
+    "pipeline_sha256": "ed08d67dab411e6082bf2562bd16b79722505a388cc283691cea17bd70a7f1f3",
     "aws_final_certification": "NOT_VERIFIED_BY_GITHUB_RESEARCH",
     "automatic_registration_authorized": false,
     "leading_exact_version": "EV_55a86e97dfadf81c_30M",
@@ -45468,7 +45468,7 @@
       }
     },
     "trailing_blocker_diagnostics": {
-      "source_stage2_sha256": "d95b1511b1ffe79d0e4859ef137678b619e5df98ce27d3624dcb8fa4455f9e2f",
+      "source_stage2_sha256": "ed08d67dab411e6082bf2562bd16b79722505a388cc283691cea17bd70a7f1f3",
       "source_stage3_sha256": "d33067188906e56752f90df2e7d8f2eba71103c76d34ef2d76906e7985a4f570",
       "status": "RESEARCH_BLOCKER_COUNTS_ONLY",
       "reasons": {
@@ -45484,6 +45484,6 @@
       }
     }
   },
-  "archive_sha256": "b04ce365ba9dd5060160610167b092af02d484b0f3b9494b311d4f5581e03b0d",
+  "archive_sha256": "008faa5f5a82ac4a1eaa8befcfb96fbf62f0887da76d68efdba8b7ce29bb5347",
   "public_secret_scan": "PASS"
 }
